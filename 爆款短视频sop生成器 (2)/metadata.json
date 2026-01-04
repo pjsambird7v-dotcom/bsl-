@@ -1,0 +1,5 @@
+{
+  "name": "爆款短视频SOP生成器",
+  "description": "基于Gemini AI的电商短视频深度拆解与脚本生成工具，将爆款逻辑转化为工业化SOP。",
+  "requestFramePermissions": []
+}
